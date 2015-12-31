@@ -4,4 +4,4 @@ Welcome to the svn-externals-disposer wiki!
 
 
 # Screenshots
-[[https://raw.githubusercontent.com/feddischson/svn-externals-disposer/master/screenshots/01.jpeg|alt=screenshot-01]]
+![screenshot-01](https://raw.githubusercontent.com/feddischson/svn-externals-disposer/master/screenshots/01.jpeg)
